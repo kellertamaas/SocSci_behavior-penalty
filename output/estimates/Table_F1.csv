@@ -1,0 +1,12 @@
+ord,comp,spec,groups,sizes,mdev
+1,Main effects,,,,
+2,"Gender, π₁ (Equation 1)",Both,Girls vs boys,"1,009 vs 1,016",0.12
+3,"Behavior, one domain",Domain,Committed vs not committed,"1,033 vs 992",0.14
+4,"Behavior, one frequency",Frequency,One frequency vs no misbehavior,range 271–318 vs 277,0.23–0.24
+5,Gender gaps,,,,
+6,"No misbehavior, β₁",Frequency,Girls vs boys,124 vs 153,0.34
+7,"One frequency, β₁ + β₃",Frequency,Girls vs boys,range 124–162 at a given frequency,0.32–0.34
+8,"One misbehavior, one domain",Domain,Girls vs boys,about 506 vs about 506 (range 486–538),0.20
+9,"Interactions, β₃",,,,
+10,Gender × one domain,Domain,"Four groups: girls and boys, with and without the behavior",about 506 each (range 471–538),0.29
+11,Gender × one frequency,Frequency,Four of the fourteen gender-by-frequency groups,124 and 153 at no misbehavior; range 127–162 at a given frequency above zero,0.46–0.48

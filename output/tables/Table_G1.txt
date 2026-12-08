@@ -1,0 +1,45 @@
+		(1)	(2)	(3)	(4)	(5)	(6)	(7)	(8)	(9)
+VARIABLES	LABELS	(0) Baseline gap	(1) Female teacher	(2) Age	(3) Experience	(4) Education	(5) Perceived boys	(6) Perceived girls	(7) Girls minus boys	(8) Best-behaved
+										
+girl	Girl (gender gap at the average teacher)	-0.050	-0.050	-0.049	-0.050	-0.050	-0.050	-0.050	-0.050	-0.051
+		(0.045)	(0.045)	(0.045)	(0.045)	(0.045)	(0.045)	(0.045)	(0.045)	(0.045)
+m_fem	Female teacher		0.067							
+			(0.170)							
+g_fem	Girl x female teacher		0.076							
+			(0.164)							
+m_age	Teacher age (per 10 years)			0.006						
+				(0.046)						
+g_age	Girl x age			0.007						
+				(0.049)						
+m_exp	Teaching experience (per 10 years)				-0.002					
+					(0.038)					
+g_exp	Girl x experience				0.018					
+					(0.039)					
+m_edu	Master's degree or higher					0.150*				
+						(0.079)				
+g_edu	Girl x master's degree or higher					-0.099				
+						(0.091)				
+m_pb	Perceived % of boys misbehaving (per 10 points)						0.011			
+							(0.026)			
+g_pb	Girl x perceived % of boys misbehaving						-0.006			
+							(0.029)			
+m_pg	Perceived % of girls misbehaving (per 10 points)							0.007		
+								(0.032)		
+g_pg	Girl x perceived % of girls misbehaving							-0.017		
+								(0.036)		
+m_dpg	Perceived % of girls minus % of boys misbehaving (per 10 points)								-0.008	
+									(0.030)	
+g_dpg	Girl x perceived % girls minus % boys misbehaving								-0.005	
+									(0.034)	
+m_g23	More girls than boys among the 3 best-behaved									-0.156*
+										(0.083)
+g_g23	Girl x more girls among the 3 best-behaved									0.058
+										(0.094)
+Constant	Constant	0.027	0.026	0.026	0.027	0.027	0.026	0.026	0.027	0.027
+		(0.040)	(0.040)	(0.040)	(0.040)	(0.040)	(0.040)	(0.040)	(0.040)	(0.040)
+										
+Observations		1,854	1,854	1,854	1,854	1,854	1,854	1,854	1,854	1,854
+R-squared		0.001	0.002	0.001	0.001	0.004	0.001	0.001	0.001	0.005
+Teachers		309	309	309	309	309	309	309	309	309
+Robust standard errors in parentheses										
+*** p<0.01, ** p<0.05, * p<0.1										

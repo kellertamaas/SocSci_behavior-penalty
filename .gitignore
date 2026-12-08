@@ -1,0 +1,7 @@
+~$*
+*.tmp
+.DS_Store
+Thumbs.db
+logs/
+data/Table_A1.dta
+data/Table_A2.dta

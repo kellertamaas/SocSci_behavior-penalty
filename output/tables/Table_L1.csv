@@ -1,0 +1,14 @@
+lab,v1,v2
+Girl (grade points),-0.08*,0.00
+,(0.03),(0.03)
+"Girl, p-value",0.01,0.93
+Girl (SD of the grade),-0.08*,0.00
+,(0.03),(0.03)
+Roma-sounding name,0.06,-0.04
+,(0.04),(0.03)
+Constant,3.14**,2.68**
+,(0.06),(0.04)
+Test fixed effects,Yes,Yes
+Observations,"1,158","1,320"
+Teachers,193,220
+R-squared,0.39,0.62

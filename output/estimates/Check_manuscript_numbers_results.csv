@@ -1,0 +1,236 @@
+item,value
+0 assessments,2025
+0 teachers,368
+1 bg min,2
+1 bg max,5
+1 bg N,2025
+1 bg_score min,1
+1 bg_score max,100
+1 bg_score N,2025
+1 wg min,1
+1 wg max,5
+1 wg N,2025
+1 wg_score min,1
+1 wg_score max,100
+1 wg_score N,2024
+1 behavior combinations observed,64
+2 bg mean nb=0,4.913357400722021
+2 bg mean nb=6,2.784982935153584
+2 bg diff nb0-nb6,2.128374465568438
+2 bg diff in SD,2.384725788092691
+2 wg mean good,4.457198443579767
+2 wg mean medium,3.407079646017699
+2 wg mean weak,2.751012145748988
+2 wg good-weak,1.706186297830779
+2 wg good-weak in SD,1.788551481759856
+3 essay on girl joint p (clustered),.6484625810654838
+3 essay quality on girl joint p,.3620997571407594
+3 writer_boy on girl coef,-.0224474882811368
+3 writer_boy on girl p,.3718657966459802
+3 wg girl x writer coef,-.0451689593424856
+3 wg girl x writer p,.4931994711094266
+3 wg_score girl x writer coef,-2.064761778165503
+3 wg_score girl x writer p,.1195794160108603
+"3 wg girl x writer p (quality, topic)",.5696150548781387
+"3 wg_score girl x writer p (quality, topic)",.1509890818904799
+4 max repeats of a name within teacher,1
+4 teachers with six students,318
+4 share of teachers with 3 girls,.4842767295597484
+4 expected share with 3 girls (hypergeom),.4329004329004329
+4 share teachers two of each ability,.1132075471698113
+"4 expected share, independent draws",.1234567901234568
+4 share nb=0,.1367901234567901
+4 share nb=6,.1446913580246914
+4 count nb=0,277
+4 mean pairwise domain correlation,.3283789584342597
+4 min pairwise domain correlation,.3017017362389877
+4 max pairwise domain correlation,.3618776507767365
+4 max repeats of an essay within teacher,1
+4 six-student teachers: good and weak essay,276
+"4 six-student teachers: good, medium, weak",276
+5 girl share,.4982716049382716
+5 N girls,1009
+5 ability on girl joint p,.5529573249200181
+5 names equal probability chi2 p,.9058855973776125
+A3 talking girl coef,.0222924779348071
+A3 talking girl se,.0217653088295429
+A3 talking girl p,.3064057082168926
+A3 shouting girl coef,.0034892658982542
+A3 shouting girl se,.0225259202212163
+A3 shouting girl p,.8769852770459516
+A3 walking girl coef,-.0182052472628237
+A3 walking girl se,.0218077961582209
+A3 walking girl p,.4043708527529679
+A3 untidiness girl coef,.0311644022693397
+A3 untidiness girl se,.0215246766247024
+A3 untidiness girl p,.1485140284255854
+A3 tardines girl coef,.0479171706609027
+A3 tardines girl se,.0220883611213246
+A3 tardines girl p,.0306982133474588
+A3 teasing girl coef,.0154846538632623
+A3 teasing girl se,.020732877522133
+A3 teasing girl p,.4556234476011435
+A4 nb=0 girl coef,-.0276965967707944
+A4 nb=0 girl se,.0151012360683301
+A4 nb=0 girl p,.0674543665880671
+A4 nb=1 girl coef,-.0000556019447027
+A4 nb=1 girl se,.0146813588259159
+A4 nb=1 girl p,.9969802783822924
+A4 nb=2 girl coef,.0000195094542815
+A4 nb=2 girl se,.0151828244091809
+A4 nb=2 girl p,.9989754417536694
+A4 nb=3 girl coef,.0177155599603566
+A4 nb=3 girl se,.0149607013285651
+A4 nb=3 girl p,.2371241232548422
+A4 nb=4 girl coef,.007011697868787
+A4 nb=4 girl se,.0158638730647368
+A4 nb=4 girl p,.6587556528202261
+A4 nb=5 girl coef,-.0029332464512302
+A4 nb=5 girl se,.0154456587943843
+A4 nb=5 girl p,.8494866078506371
+A4 nb=6 girl coef,.0059386778833021
+A4 nb=6 girl se,.0156382754746943
+A4 nb=6 girl p,.7043486246348636
+A5 essay=1 girl coef,-.0336567350538072
+A5 essay=1 girl se,.0157166691775628
+A5 essay=1 girl p,.0328943562650824
+A5 essay=2 girl coef,.0018855887563113
+A5 essay=2 girl se,.0152546695632444
+A5 essay=2 girl p,.9016938666524696
+A5 essay=3 girl coef,-.0030493277042055
+A5 essay=3 girl se,.0157723714287131
+A5 essay=3 girl p,.8468047474122847
+A5 essay=4 girl coef,.0078047571853321
+A5 essay=4 girl se,.0152454814353971
+A5 essay=4 girl p,.6090015817314226
+A5 essay=5 girl coef,.0038062945303294
+A5 essay=5 girl se,.015095641490945
+A5 essay=5 girl p,.8010699305491978
+A5 essay=6 girl coef,.0087548676088434
+A5 essay=6 girl se,.0151316010115736
+A5 essay=6 girl p,.5632263360429773
+A5 essay=7 girl coef,.0126713905558634
+A5 essay=7 girl se,.0146965344139482
+A5 essay=7 girl p,.3891390507763797
+A5 essay=8 girl coef,.0017831641213331
+A5 essay=8 girl se,.014780975738734
+A5 essay=8 girl p,.904042889003548
+5 omnibus domains p,.1248158330321077
+5 omnibus frequency p,.6081675265248347
+5 omnibus essays p,.6484625810654722
+5 omnibus all p,.3243603973183154
+6 MDE gender main (ex ante),.1248466968673137
+6 MDE domain main (ex ante),.1430298596649178
+6 MDE frequency main (ex ante),.2335667827739556
+6 MDE gap given nb (ex ante),.3303133119187787
+6 MDE gap given single domain,.2022747673624472
+6 MDE interaction domain (ex ante),.2860597193298355
+6 MDE interaction frequency (ex ante),.4671335655479112
+"6 MDE gap given nb, realized min",.3151035733054349
+"6 MDE gap given nb, realized max",.3419488232340872
+"6 MDE frequency main, realized min",.2308684636856214
+"6 MDE frequency main, realized max",.2400077822161708
+"6 MDE frequency interaction, realized min",.4631404770555655
+"6 MDE frequency interaction, realized max",.4818068464525801
+"6 MDE domain main, realized min",.1430312723264354
+"6 MDE domain main, realized max",.143215240488056
+"6 MDE gap given domain, realized min",.1973313262274273
+"6 MDE gap given domain, realized max",.2020246262241718
+"6 MDE domain interaction, realized min",.2860758281341978
+"6 MDE domain interaction, realized max",.2864685509096944
+"6 MDE gap given no misbehavior, realized",.3394242766470942
+7 teachers with fewer than six,50
+7 share teachers with fewer than six,.1358695652173913
+7 assessments by incomplete teachers,117
+7 incomplete teachers with survey answers,0
+7 complete teachers with survey answers,310
+7 dropout on first vignette: girl p,.4293832156861376
+7 dropout on first vignette: ability p,.1116887107714169
+7 dropout on first vignette: nb p,.0142255907740856
+7 dropout on first vignette: essay quality p,.5971294924572335
+"7 dropout on first vignette characteristics, joint p",.0197798269804415
+"7 dropout on first grades, joint p",.1798860449926728
+"7 stopping after this student, joint p",.1550674600056245
+"7 stopping after a girl vs boy, coef",.0014078858087858
+"7 stopping after a girl vs boy, p",.8627748711294275
+7 z_bg girl x position coef,-.0122808020340384
+7 z_bg girl x position p,.6436803200580596
+7 z_bg_score girl x position coef,.0151632715089553
+7 z_bg_score girl x position p,.5527989076296065
+7 z_wg girl x position coef,.0343812517906134
+7 z_wg girl x position p,.1858056839532722
+7 z_wg_score girl x position coef,.0291152972800024
+7 z_wg_score girl x position p,.2611258663508442
+"7 z_bg girl x position p, nb controlled",.1904744582741386
+"7 z_wg girl x position p, nb controlled",.2025857627498882
+"7 z_bg H2 girl main, all",.0158173629786682
+"7 z_bg H2 girl main p, all",.7009727409917756
+"7 z_bg beta1 well-behaved gap, all",-.0711878525572808
+"7 z_bg beta1 p, all",.1176012257352647
+"7 z_bg mean domain interaction, all",.0396922428304729
+"7 z_bg mean domain interaction p, all",.0016720533739589
+"7 z_bg H2 girl main, complete",.01357664043434
+"7 z_bg H2 girl main p, complete",.7495382480426709
+"7 z_bg beta1 well-behaved gap, complete",-.0794625254205043
+"7 z_bg beta1 p, complete",.0929911077932448
+"7 z_bg mean domain interaction, complete",.0439540317164796
+"7 z_bg mean domain interaction p, complete",.0008682064519067
+"7 z_bg_score H2 girl main, all",.0343687951727014
+"7 z_bg_score H2 girl main p, all",.3908714382407452
+"7 z_bg_score beta1 well-behaved gap, all",-.0122103222894267
+"7 z_bg_score beta1 p, all",.7759871283840675
+"7 z_bg_score mean domain interaction, all",.0256053961523998
+"7 z_bg_score mean domain interaction p, all",.0746374027035049
+"7 z_bg_score H2 girl main, complete",.0342215973100869
+"7 z_bg_score H2 girl main p, complete",.4045112459689081
+"7 z_bg_score beta1 well-behaved gap, complete",-.0049900657788241
+"7 z_bg_score beta1 p, complete",.9083261802530322
+"7 z_bg_score mean domain interaction, complete",.0254265088686566
+"7 z_bg_score mean domain interaction p, complete",.0866796230251183
+"7 z_wg H2 girl main, all",-.0459744365815632
+"7 z_wg H2 girl main p, all",.2883586410055968
+"7 z_wg beta1 well-behaved gap, all",-.2317937936705078
+"7 z_wg beta1 p, all",.0068858648349866
+"7 z_wg mean domain interaction, all",.0640005374915641
+"7 z_wg mean domain interaction p, all",.005937071416703
+"7 z_wg H2 girl main, complete",-.0484220144175803
+"7 z_wg H2 girl main p, complete",.2812453990992315
+"7 z_wg beta1 well-behaved gap, complete",-.2415435508353986
+"7 z_wg beta1 p, complete",.0074257581435083
+"7 z_wg mean domain interaction, complete",.0659716272886856
+"7 z_wg mean domain interaction p, complete",.0068581824501711
+"7 z_wg_score H2 girl main, all",-.0294522635051536
+"7 z_wg_score H2 girl main p, all",.4911217689119557
+"7 z_wg_score beta1 well-behaved gap, all",-.2275011655484629
+"7 z_wg_score beta1 p, all",.006198563732445
+"7 z_wg_score mean domain interaction, all",.06815564067004
+"7 z_wg_score mean domain interaction p, all",.0034862243461788
+"7 z_wg_score H2 girl main, complete",-.0344059242810892
+"7 z_wg_score H2 girl main p, complete",.4337939724637673
+"7 z_wg_score beta1 well-behaved gap, complete",-.2267479599176287
+"7 z_wg_score beta1 p, complete",.0091680542426824
+"7 z_wg_score mean domain interaction, complete",.0658082375237357
+"7 z_wg_score mean domain interaction p, complete",.006949899689412
+8 possible profiles (2x3x64x8),3072
+8 distinct profiles realized,1209
+8 distinct profiles with 12 names,1734
+"8 position on girl, joint p",.4760832726164762
+"8 position on nb, joint p",.9667244156268957
+"8 position on ability, joint p",.1601095263918354
+"8 position on essay quality, joint p",.8582139051055933
+"9 z_bg slope per position, teacher FE",-.0323701430040925
+9 z_bg slope per position p,.0000967606195838
+"9 z_wg slope per position, teacher FE",.0272616303476118
+9 z_wg slope per position p,.0241816804176352
+9 z_bg nb x position coef,-.0169494179801617
+9 z_bg nb x position p,8.94607187957e-06
+9 z_wg nb x position coef,-.0055595311307762
+9 z_wg nb x position p,.36184020478608
+9 z_bg girl x nb x position coef,.0108843938097856
+9 z_bg girl x nb x position p,.1604322897397656
+9 z_wg girl x nb x position coef,.0149489271088886
+9 z_wg girl x nb x position p,.2411313323238201
+"9 z_bg girl x nb, positions 1-3",.0257827680505673
+"9 z_bg girl x nb, positions 4-6",.0567436154337599
+"9 z_wg girl x nb, positions 1-3",.0601579996067869
+"9 z_wg girl x nb, positions 4-6",.0691383702492721

@@ -1,0 +1,25 @@
+lab,c_c,c_l,c_p,c_n
+,Completers,Leavers,p-value,N (completers / leavers)
+Gender of the first student seen,,,,
+First student seen is a girl (share),49.7%,44.0%,0.45,318 / 50
+Grades given to the first student seen (SD),,,,
+Essay grade,−0.02,−0.16,0.28,318 / 50
+Behavior grade,0.14,−0.04,0.23,318 / 50
+Number of misbehaviors of the first student seen (share of teachers),,,,
+No misbehavior,14.2%,22.0%,0.21,318 / 50
+1 misbehavior,12.3%,2.0%,< 0.01,318 / 50
+2 misbehaviors,16.4%,14.0%,0.66,318 / 50
+3 misbehaviors,13.2%,18.0%,0.41,318 / 50
+4 misbehaviors,14.8%,12.0%,0.58,318 / 50
+5 misbehaviors,13.2%,10.0%,0.49,318 / 50
+6 misbehaviors,16.0%,22.0%,0.34,318 / 50
+"Joint test, all seven categories (Fisher's exact)",,,0.17,
+Essay of the first student seen (share of teachers; every first essay is on topic A),,,,
+"Essay A1 (grandma's house, good)",25.8%,22.0%,0.55,318 / 50
+"Essay A2 (grandma's house, medium)",24.2%,24.0%,0.97,318 / 50
+"Essay A3 (grandma's house, medium)",27.0%,24.0%,0.64,318 / 50
+"Essay A4 (grandma's house, weak)",23.0%,30.0%,0.31,318 / 50
+"Joint test, all four essays (Fisher's exact)",,,0.75,
+Survey context,,,,
+Survey date (days since 16 April 2025),64.2,72.1,0.45,318 / 50
+Participating teachers in the school,10.9,5.1,< 0.01,318 / 50

@@ -1,0 +1,11 @@
+d1,d2,d3,d4,d5
+,Behavior grade,Behavior score,Essay grade,Essay score
+"Girl (π1: gender gap, vignette students 1 to 3)",0.02,0.00,−0.08,−0.06
+,(0.06),(0.06),(0.06),(0.06)
+"Late (boys, vignette students 4 to 6 versus 1 to 3)",−0.11,−0.17**,0.05,0.10+
+,(0.06),(0.06),(0.06),(0.06)
+Late × girl (change in π1),0.00,0.08,0.07,0.06
+,(0.09),(0.09),(0.09),(0.09)
+"Gender gap, vignette students 4 to 6 (π1 + late × girl)",0.02,0.08,−0.01,0.00
+,(0.06),(0.06),(0.07),(0.07)
+Assessments (teachers),"2,025 (368)","2,025 (368)","2,025 (368)","2,024 (368)"

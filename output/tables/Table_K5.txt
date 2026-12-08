@@ -1,0 +1,16 @@
+	(1)	(2)	(3)	(4)	(5)	(6)	(7)	(8)	(9)	(10)	(11)	(12)
+VARIABLES	Behavior grade (1)	Behavior grade (2)	Behavior grade (3)	Behavior score (1)	Behavior score (2)	Behavior score (3)	Essay grade (1)	Essay grade (2)	Essay grade (3)	Essay score (1)	Essay score (2)	Essay score (3)
+												
+girl	0.02	0.02	-0.02	0.03	0.04	0.02	-0.05	-0.01	-0.01	-0.03	0.01	0.01
+	(0.04)	(0.04)	(0.05)	(0.04)	(0.04)	(0.05)	(0.04)	(0.03)	(0.03)	(0.04)	(0.03)	(0.03)
+Constant	-0.01	0.08	0.16	-0.02	0.04	0.10	0.02	0.98**	0.96**	0.01	0.86**	0.84**
+	(0.03)	(0.06)	(0.10)	(0.04)	(0.06)	(0.11)	(0.04)	(0.04)	(0.07)	(0.04)	(0.04)	(0.07)
+												
+Observations	2,025	2,025	1,657	2,025	2,025	1,657	2,025	2,025	1,657	2,024	2,024	1,656
+R-squared	0.00	0.00	0.00	0.00	0.01	0.01	0.00	0.44	0.47	0.00	0.39	0.43
+Essay fixed effects	No	Yes	Yes	No	Yes	Yes	No	Yes	Yes	No	Yes	Yes
+Preceding essay	No	No	Yes	No	No	Yes	No	No	Yes	No	No	Yes
+Teachers	368	368	349	368	368	349	368	368	349	368	368	348
+p joint test preceding essay			0.607			0.207			0.00210			0.00222
+Robust standard errors in parentheses												
+** p<0.01, * p<0.05, + p<0.1												
